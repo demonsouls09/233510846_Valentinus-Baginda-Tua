@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Panduan Akademik Mahasiswa",
+    "slug": "panduan-akademik-mahasiswa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "panduanakademik",
+    "android": {
+      "package": "com.mahasiswa.panduanakademik",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "panduanakademik"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    }
+  }
+}

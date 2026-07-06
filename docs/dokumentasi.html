@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><title>Dokumentasi EduGuide Data Storage</title>
+<style>body{font-family:Arial,sans-serif;margin:42px;color:#17201b;line-height:1.45}h1{color:#006c4f}h2{color:#38656a}table{border-collapse:collapse;width:100%}td,th{border:1px solid #d7ddd4;padding:8px;vertical-align:top}th{background:#e6eae1}code{background:#eef2ed;padding:2px 5px;border-radius:4px}</style></head>
+<body>
+<h1>Dokumentasi EduGuide: Navigasi, Intent, dan Data Storage</h1>
+<p><b>Nama:</b> Valentinus Baginda Tua<br><b>NPM:</b> 233510846</p>
+<h2>Ringkasan</h2><p>Aplikasi EduGuide dikembangkan dengan React Native Expo. Versi ini menambahkan AsyncStorage sebagai penyimpanan utama, SQLite sebagai cache bonus, React Context untuk state management, CRUD mata kuliah, search, filter, pengaturan aplikasi, serta penyimpanan data mahasiswa.</p>
+<h2>Teknologi</h2><ul><li>React Native Expo</li><li>React Navigation Stack dan Bottom Tabs</li><li>@react-native-async-storage/async-storage</li><li>expo-sqlite</li><li>React Context</li><li>FlatList, TextInput, Modal</li><li>Linking dan Share</li></ul>
+<h2>Penjelasan Program</h2>
+<table><tr><th>File</th><th>Penjelasan</th></tr>
+<tr><td>EduGuideContext.js</td><td>Pusat state, CRUD, loading, saving, error handling, AsyncStorage, dan cache SQLite.</td></tr>
+<tr><td>asyncStorageService.js</td><td>Service penyimpanan utama untuk mahasiswa, mata kuliah, dan pengaturan.</td></tr>
+<tr><td>sqliteCache.js</td><td>Cache bonus menggunakan expo-sqlite.</td></tr>
+<tr><td>CourseFormModal.js</td><td>Modal form tambah dan edit mata kuliah.</td></tr>
+<tr><td>CoursesScreen.js</td><td>FlatList, Searchbar, filter SKS, FAB tambah, dan navigasi detail.</td></tr>
+<tr><td>CourseDetailScreen.js</td><td>Detail, edit, hapus, share, WhatsApp, email, maps, telepon, dan daftar.</td></tr>
+<tr><td>ProfileScreen.js</td><td>Form penyimpanan data mahasiswa.</td></tr>
+<tr><td>SettingsScreen.js</td><td>Simpan dark mode, notifikasi, compact list, dan reset data.</td></tr>
+</table>
+<h2>Catatan Menjalankan</h2><p>Jika Expo Go hanya loading saat scan QR, jalankan <code>npm start -- --tunnel</code>, pastikan HP dan laptop memiliki koneksi internet stabil, lalu scan ulang QR mode tunnel.</p>
+</body></html>
